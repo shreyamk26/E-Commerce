@@ -1,0 +1,14 @@
+/* --- Centering Container --- */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh; /* Ensures spinner is centered vertically on the page */
+}
+
+/* --- Spinner Sizing & Color --- */
+.loader-container .spinner-border {
+  width: 4rem;
+  height: 4rem;
+  color: var(--amazon-accent);
+}

@@ -1,0 +1,26 @@
+
+/* Styles for the main home page grid and headings. */
+
+/* --- Page Header --- */
+.products-heading {
+  color: var(--text-primary);
+  font-weight: 500;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--border-color);
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Product Grid Animations --- */
+.product-grid-item {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn-slideUp 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn-slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

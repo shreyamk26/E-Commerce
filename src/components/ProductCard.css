@@ -1,0 +1,77 @@
+
+/* Styles for the individual product card component. */
+
+/* --- Main Card Styles & Hover Effect --- */
+.product-card {
+  border: 1px solid var(--border-color);
+  background-color: var(--card-background);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Uniform Image Sizing --- */
+/* This wrapper creates a perfect square "frame" to hold the product image. */
+.product-card-image-wrapper {
+  aspect-ratio: 1 / 1; /* Enforces a 1:1 aspect ratio (a square) */
+  width: 100%;
+  padding: 1rem;
+}
+
+/* This rule makes the image fit inside the square frame without distortion. */
+.product-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Scales the image down to fit, without stretching or cropping */
+}
+
+/* --- Card Content (Title & Price) --- */
+.product-title a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.product-title a:hover {
+  text-decoration: underline;
+  color: var(--link-hover-color);
+}
+
+.product-price {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+/* --- Wishlist Button --- */
+/* Positions the heart icon in the top-right corner of the card. */
+.wishlist-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  font-size: 1.5rem;
+  padding: 0;
+  line-height: 1;
+  color: var(--text-secondary); /* Neutral default color */
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* --- Wishlist Button States (Hover & Active) --- */
+.wishlist-btn:hover {
+  color: #e53935 !important; /* Red on hover */
+  transform: scale(1.2);
+}
+
+.wishlist-btn.active {
+  color: #e53935 !important; 
+  animation: pop 0.3s ease-out;
+}
+
+/* A simple animation to make the heart "pop" when clicked. */
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+  100% { transform: scale(1.1); }
+}

@@ -1,0 +1,13 @@
+/* --- Main Button Style --- */
+.theme-switcher-btn {
+  font-size: 1.25rem;
+  color: #FFF !important; /* White color to stand out on the dark navbar */
+  padding: 0.25rem 0.5rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+/* --- Hover State --- */
+.theme-switcher-btn:hover {
+  color: var(--amazon-accent) !important;
+  transform: scale(1.1);
+}

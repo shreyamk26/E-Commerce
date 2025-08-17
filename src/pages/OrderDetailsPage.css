@@ -1,0 +1,32 @@
+
+/* Styles for the single order detail view. */
+
+/* --- Header & Summary Card --- */
+.order-summary-header {
+  font-size: 0.9rem;
+  background-color: var(--subtle-accent-background);
+  color: var(--text-primary);
+}
+
+.order-summary-card {
+  position: sticky;
+  top: 20px;
+}
+
+/* --- Item List --- */
+.order-item-row {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1rem;
+  margin-bottom: 1rem !important;
+}
+
+.order-item-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0 !important;
+}
+
+.item-price {
+  font-size: 1.1rem;
+  font-weight: 500;
+}

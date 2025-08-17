@@ -1,0 +1,27 @@
+
+/* Styles for the user's wishlist page. */
+
+/* --- Page Header --- */
+.page-header {
+  font-weight: 400;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 20px;
+}
+
+/* --- Wishlist Item Card --- */
+.wishlist-item-card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  animation: slideInUp 0.5s ease-out;
+}
+
+/* --- Item Details --- */
+.wishlist-item-title {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.wishlist-item-title:hover {
+  color: var(--link-hover-color);
+}

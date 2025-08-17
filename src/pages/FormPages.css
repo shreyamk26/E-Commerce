@@ -1,0 +1,89 @@
+/* src/pages/FormPages.css */
+/* Shared styles for the Login and Signup pages. */
+
+/* --- Main Container --- */
+.form-container {
+  padding-top: 2rem;
+  max-width: 450px;
+  margin: auto;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* --- Logo --- */
+.form-logo {
+  font-family: 'Ember', sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--text-primary);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  display: block;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.form-logo span {
+  color: var(--amazon-accent);
+}
+
+/* --- Form Card --- */
+.form-card {
+  border: 1px solid var(--border-color);
+  background-color: var(--card-background);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.form-card:hover {
+  transform: translateY(-3px);
+}
+
+.form-card .card-body {
+  padding: 2rem;
+}
+
+.form-card .card-footer {
+  background-color: var(--subtle-accent-background);
+  border-top: 1px solid var(--border-color);
+  font-size: 0.9rem;
+  padding: 1rem;
+}
+
+/* --- Input Fields --- */
+.form-card input.form-control {
+  border-radius: 6px;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.form-card input.form-control:focus {
+  border-color: var(--amazon-accent);
+  box-shadow: 0 0 0 3px rgba(228, 121, 17, 0.3);
+}
+
+/* --- Error Messages --- */
+.invalid-feedback {
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+  color: #d9534f;
+}
+
+/* --- Primary Button for Forms --- */
+.btn-form-primary {
+  color: #111 !important;
+  background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+  border: 1px solid;
+  border-color: #a88734 #9c7e31 #846a29;
+  border-radius: 8px;
+  padding: 0.7rem;
+  font-weight: 600;
+  transition: background 0.3s ease-in-out, transform 0.1s ease-in-out;
+}
+
+.btn-form-primary:hover {
+  background: linear-gradient(to bottom, #f5d78e, #eeb933);
+  transform: scale(1.02);
+}

@@ -1,0 +1,22 @@
+.notification-container {
+  position: fixed !important;
+  z-index: 9999 !important;
+}
+
+.notification-container .toast {
+  background-color: var(--amazon-secondary) !important;
+  color: #FFF;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.icon-success { 
+  color: #28a745;
+}
+.icon-info { 
+  color: #17a2b8;
+}
+.icon-danger { 
+  color: #dc3545;
+}

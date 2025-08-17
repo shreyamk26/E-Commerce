@@ -1,0 +1,24 @@
+
+/* Styles for the list of displayed customer reviews. */
+
+/* --- Main Card --- */
+.reviews-list-card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+}
+
+/* --- Individual Review Item --- */
+.review-item {
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.review-item:last-child {
+  border-bottom: none !important;
+}
+
+/* --- Reviewer Details --- */
+.review-date {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}

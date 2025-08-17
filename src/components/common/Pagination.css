@@ -1,0 +1,35 @@
+/* src/components/common/Pagination.css */
+/* Styles for the custom Pagination component. */
+
+/* --- General Item Styling --- */
+.pagination-custom .page-item .page-link {
+  background-color: var(--card-background);
+  color: var(--link-color);
+  border-color: var(--border-color);
+  transition: all 0.2s ease;
+}
+
+/* --- State: Active --- */
+/* Styles for the currently selected page number. */
+.pagination-custom .page-item.active .page-link {
+  background-color: var(--amazon-accent);
+  border-color: var(--amazon-accent);
+  color: var(--amazon-primary);
+  font-weight: bold;
+  z-index: 1;
+}
+
+/* --- State: Hover --- */
+/* Styles for hovering over a non-active page number. */
+.pagination-custom .page-item:not(.active) .page-link:hover {
+  background-color: var(--subtle-accent-background);
+  border-color: var(--amazon-accent);
+}
+
+/* --- State: Disabled --- */
+/* Styles for the disabled 'Prev' and 'Next' buttons. */
+.pagination-custom .page-item.disabled .page-link {
+  background-color: transparent;
+  color: var(--text-secondary);
+  opacity: 0.6;
+}

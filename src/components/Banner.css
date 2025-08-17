@@ -1,0 +1,31 @@
+/* --- Main Carousel Container --- */
+.banner-carousel {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Carousel Image --- */
+.carousel-image {
+  max-height: 400px;
+  object-fit: cover; /* Prevents image stretching */
+}
+
+/* --- Custom Caption Styling --- */
+.carousel-caption-custom {
+  background-color: rgba(19, 26, 34, 0.7); /* Semi-transparent background for readability */
+  padding: 1.5rem;
+  border-radius: 8px;
+  bottom: 10%;
+  max-width: 60%;
+  margin: auto;
+}
+
+.carousel-caption-custom h3 {
+  font-weight: 700;
+  color: var(--amazon-accent);
+}
+
+.carousel-caption-custom p {
+  color: #FFF;
+}

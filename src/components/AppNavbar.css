@@ -1,0 +1,44 @@
+/* --- Main Navbar Styles --- */
+.app-navbar {
+  background-color: var(--amazon-secondary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Brand Logo --- */
+.navbar-brand-custom {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #FFF !important;
+}
+
+.navbar-brand-custom span {
+    color: var(--amazon-accent);
+}
+
+/* --- Navigation Links --- */
+.nav-link-custom {
+  color: #FFF !important;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  padding-bottom: 5px;
+  border-bottom: 3px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+/* --- Link States (Hover & Active) --- */
+.nav-link-custom:hover {
+  color: var(--amazon-accent) !important;
+  border-bottom-color: var(--amazon-accent-darker);
+}
+
+.nav-link-custom.active {
+  color: var(--amazon-accent) !important;
+  border-bottom-color: var(--amazon-accent);
+}
+
+/* --- Cart Badge --- */
+.cart-badge {
+  background-color: var(--amazon-accent) !important;
+  color: var(--amazon-primary) !important;
+  font-weight: bold;
+}

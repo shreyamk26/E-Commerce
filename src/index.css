@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Ember:wght@300;400;500;700&display=swap');
+
+:root {
+  --amazon-background: #EAEDED;
+  --amazon-primary: #131A22;
+  --amazon-secondary: #232F3E;
+  --amazon-accent: #FF9900;
+  --amazon-accent-darker: #E68A00;
+  --text-primary: #0F1111;
+  --text-secondary: #565959;
+  --link-color: #007185;
+  --link-hover-color: #C7511F;
+  --border-color: #DDD;
+  --card-background: #FFFFFF;
+  --input-background: #FFFFFF;
+  --subtle-accent-background: #f8f9fa;
+  --transition-speed: 0.2s;
+}
+
+[data-theme='dark'] {
+  --amazon-background: #131A22;
+  --amazon-primary: #0F1111;
+  --amazon-secondary: #1a242f;
+  --amazon-accent: #FF9900;
+  --amazon-accent-darker: #E68A00;
+  --text-primary: #FFFFFF;
+  --text-secondary: #DDDDDD;
+  --link-color: #00A8C8;
+  --link-hover-color: #FFA500;
+  --border-color: #3a4553;
+  --card-background: #232F3E;
+  --input-background: #232F3E;
+  --subtle-accent-background: #1a242f;
+}
+
+body {
+  margin: 0;
+  font-family: 'Ember', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--amazon-background);
+  color: var(--text-primary);
+  transition: background-color var(--transition-speed) ease-in-out, color var(--transition-speed) ease-in-out;
+}
+
+a {
+  text-decoration: none;
+  color: var(--link-color);
+  transition: color var(--transition-speed) ease;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--link-hover-color);
+}
+
+.main-content {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+  min-height: calc(100vh - 150px);
+}

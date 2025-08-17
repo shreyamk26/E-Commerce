@@ -1,0 +1,15 @@
+/* --- Main Filter Container --- */
+.filter-container {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Form Inputs --- */
+.filter-container .form-control,
+.filter-container .form-select {
+  background-color: var(--input-background);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}

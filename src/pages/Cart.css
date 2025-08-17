@@ -1,0 +1,91 @@
+
+/* Styles for the Shopping Cart page. */
+
+/* --- Main Container & Header --- */
+.cart-container {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.cart-items-card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+}
+
+.cart-header {
+  font-weight: 400;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 0; /* Adjusted for Card.Header */
+}
+
+/* --- Cart Item Styling --- */
+.cart-item {
+  padding: 1.5rem 1rem;
+  background-color: transparent; /* Inherits from card body */
+  animation: slideInUp 0.5s ease-out both;
+}
+
+.cart-item-image {
+  max-width: 80px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.cart-item-image:hover {
+  transform: scale(1.1);
+}
+
+.cart-item-title {
+  color: var(--link-color);
+  font-weight: 500;
+}
+
+.cart-item-title:hover {
+  text-decoration: underline;
+}
+
+.cart-item-price {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* --- Controls (Quantity and Remove) --- */
+.cart-quantity-input {
+  max-width: 70px;
+  text-align: center;
+  background-color: var(--input-background);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.cart-item-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* --- Subtotal Summary Card --- */
+.summary-card {
+  border-radius: 8px;
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  position: sticky;
+  top: 20px;
+}
+
+.subtotal-title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 767px) {
+  .cart-item-price {
+    font-size: 1rem;
+  }
+
+  .cart-item-controls {
+    justify-content: flex-start;
+    margin-top: 10px;
+  }
+}

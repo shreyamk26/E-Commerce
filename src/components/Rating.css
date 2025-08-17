@@ -1,0 +1,13 @@
+/* --- Main Rating Container --- */
+.rating {
+  display: flex;
+  align-items: center;
+  color: #ffb400; /* Amazon's star color */
+}
+
+/* --- Review Count Text --- */
+.rating-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-left: 0.5rem;
+}

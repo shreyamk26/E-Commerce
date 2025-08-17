@@ -1,0 +1,63 @@
+
+/* Styles for the single product detail page. */
+
+/* --- Main Layout --- */
+.product-detail-container {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.product-main-section {
+  background-color: var(--card-background);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+/* --- Product Image Column --- */
+.product-detail-image {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: #fff; /* Always white for image clarity */
+  transition: transform 0.3s ease;
+}
+
+.product-detail-image:hover {
+  transform: scale(1.03);
+}
+
+/* --- Product Info Column --- */
+.product-info-col hr {
+  border-color: var(--border-color);
+  opacity: 0.5;
+}
+
+.product-price {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.product-price span {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #B12704; /* Amazon's red price color */
+}
+
+/* --- Buy Box Column --- */
+.buy-box-card {
+  border: 1px solid #c7c7c7;
+  border-radius: 8px;
+  background-color: var(--card-background);
+}
+
+.buy-box-price {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #B12704;
+  margin-bottom: 0.5rem;
+}
+
+.buy-box-status {
+  color: #007600; /* Green "In Stock" color */
+  font-weight: 500;
+}

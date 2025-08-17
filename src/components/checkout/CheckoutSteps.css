@@ -1,0 +1,32 @@
+
+/* --- Main Container --- */
+.checkout-steps-container {
+  display: flex;
+  gap: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* --- Individual Step Item --- */
+.checkout-steps-container .nav-item {
+  color: var(--text-secondary);
+  text-align: center;
+  opacity: 0.5;
+}
+
+/* --- Active Step State --- */
+.checkout-steps-container .nav-item.active {
+  color: var(--amazon-accent);
+  font-weight: bold;
+  opacity: 1;
+}
+
+.step-number {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+/* --- Progress Bar --- */
+.checkout-progress-bar .progress-bar {
+  background-color: var(--amazon-accent) !important;
+}
